@@ -1,0 +1,8 @@
+PatientID,Department,Name,Doctor,BillAmount,InsuranceCovered,FinalAmount
+101,Cardiology,Alice,Dr. Smith,5000.0,2000,3000
+102,Neurology,Bob,Dr. John,6233.333333333333,1500,3500
+103,Orthopedics,Charlie,Dr. Lee,7500.0,2500,5000
+104,Cardiology,David,Dr. Smith,6200.0,3000,3200
+105,Dermatology,Eva,Dr. Rose,6233.333333333333,1000,4000
+999,Emergency,Imran,Dr.Imran,4000.0,,4000
+1000,ICU,Farooq,Dr.Farooq,5000.0,,5000
